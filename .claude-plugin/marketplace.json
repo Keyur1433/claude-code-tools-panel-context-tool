@@ -1,0 +1,6 @@
+{
+  "name": "tools-view",
+  "description": "tools-view: a Tools panel above the Claude Code prompt",
+  "owner": { "name": "Keyur Aj" },
+  "plugins": [{ "name": "tools-view", "source": "./" }]
+}

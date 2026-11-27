@@ -1,0 +1,8 @@
+{
+  "name": "tools-view",
+  "version": "0.1.0",
+  "description": "A compact Tools view above the prompt: one-bar context breakdown now, more tabs later.",
+  "types": "./types/index.d.ts",
+  "author": { "name": "Keyur Aj" },
+  "repository": "https://github.com/Keyur1433/claude-code-tools-panel-context-tool"
+}
